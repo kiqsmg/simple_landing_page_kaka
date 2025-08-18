@@ -142,7 +142,7 @@ Esta landing page foi completamente otimizada para aparecer no Google quando pes
 ### ✅ **Otimizações SEO Implementadas:**
 
 #### **1. Meta Tags Completas:**
-- Title otimizado: "Aulas de Direção para Habilitados | DIRIJA SC - Florianópolis"
+- Title otimizado: "Aulas de Direção para Habilitados | Dirija + SC - Florianópolis"
 - Meta description com palavras-chave
 - Keywords meta tag
 - Canonical URL

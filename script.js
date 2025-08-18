@@ -184,7 +184,7 @@ document.addEventListener('DOMContentLoaded', function() {
         if (link.querySelector('.fa-whatsapp')) {
             link.addEventListener('click', function(e) {
                 e.preventDefault();
-                const phoneNumber = '5548988066400'; // DIRIJA SC - Instrutora Karine
+                const phoneNumber = '5548988066400'; // Dirija + SC - Instrutora Karine
                 const message = 'Olá! Gostaria de agendar uma aula de direção para habilitados.';
                 const whatsappURL = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
                 window.open(whatsappURL, '_blank');

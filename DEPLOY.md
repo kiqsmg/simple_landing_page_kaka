@@ -1,4 +1,4 @@
-# 🚀 DIRIJA SC - Deployment Checklist
+# 🚀 Dirija + SC - Deployment Checklist
 
 ## ✅ **Pre-Deployment Checklist**
 
@@ -98,7 +98,7 @@
 - [ ] Monitorar palavras-chave
 
 ### **2. Google My Business**
-- [ ] Criar perfil "Dirija Mais SC"
+- [ ] Criar perfil "Dirija + SC"
 - [ ] Adicionar endereço de atendimento
 - [ ] Fotos do carro T5 JAC MOTORS
 - [ ] Foto da instrutora Karine
@@ -177,4 +177,4 @@ Para suporte técnico:
 
 ---
 
-**🚗 DIRIJA SC está pronta para o sucesso online! ✨** 
+**🚗 Dirija + SC está pronta para o sucesso online! ✨** 

@@ -1,4 +1,4 @@
-# DIRIJA SC - Apache Configuration for Production
+# Dirija + SC - Apache Configuration for Production
 
 # Enable GZIP Compression
 <IfModule mod_deflate.c>
